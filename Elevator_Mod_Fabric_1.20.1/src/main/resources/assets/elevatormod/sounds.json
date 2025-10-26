@@ -1,0 +1,14 @@
+{
+  "motor": [
+    {
+      "name": "elevatormod:motor",
+      "stream": true
+    }
+  ],
+  "arrival": [
+    {
+      "name": "elevatormod:arrival",
+      "stream": false
+    }
+  ]
+}
